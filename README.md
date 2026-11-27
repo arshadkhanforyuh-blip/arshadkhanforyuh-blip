@@ -30,14 +30,12 @@ I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India op
 
 ## 🎯 What I Focus On
 
-| Area | What it means in my work |
-| --- | --- |
-| ⚙️ **Operations Automation** | Turning manual HR, payroll and compliance steps into workflows that run by themselves, with an audit trail behind every action |
-| 🌐 **Browser Automation** | Reliable bots for websites that have no API: saved sessions, rate limits, crash recovery and a human approval step where it counts |
-| 📄 **Document Generation** | Filling, signing and stamping PDFs and Word files from templates: offer letters, government forms, contracts and letters |
-| 🧠 **AI Agents & LLMs** | Assistants built on Claude and on local models (Ollama) that read, draft, sort and route work, instead of only chatting |
-| ☁️ **Cloud & Reliability** | Linux servers, Cloudflare, PostgreSQL, backups, uptime alerts and deploys that are safe to run on a Friday |
-| 🧭 **Process Design** | Mapping how work really moves between people, then deciding what to automate and what should stay human |
+- ⚙️ **Automation**: if I do it twice, a bot does it the third time
+- 🌐 **Browser bots**: no API? No problem
+- 📄 **Documents**: PDFs that fill, sign and file themselves
+- 🧠 **AI agents**: AI that gets work done, not just chats
+- ☁️ **Uptime**: deploys I'd happily run on a Friday
+- 🧭 **Process**: automate the boring parts, keep the human parts human
 
 ## 🛠️ Tech Stack
 
@@ -65,7 +63,10 @@ I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India op
 
 <p align="center">
   <img src="assets/card-hr.svg" width="49%" alt="Project 01: HR Automation Platform" />
-  <img src="assets/card-reels.svg" width="49%" alt="Project 02: VOIDMEW Reel Bot" />
+  <img src="assets/card-kairos.svg" width="49%" alt="Project 02: Kairos AutoApply" />
+</p>
+<p align="center">
+  <img src="assets/card-reels.svg" width="49%" alt="Project 03: VOIDMEW Reel Bot" />
 </p>
 
 <details>
@@ -84,6 +85,20 @@ I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India op
 </details>
 
 <details>
+<summary><b>✦ Kairos AutoApply: features & technical highlights</b></summary>
+
+<br />
+
+- Windows desktop app that finds jobs and ranks each one against the candidate's resume
+- Tailors the resume per job, then a browser agent fills the employer's application form
+- Dry run by default: it stops before Submit so a person reviews what would be sent
+- Multi-user like a recruiting team: admins, recruiters, and separate candidate profiles
+- Tracker from "applied" to "offer", with replies pulled in from the inbox
+- Stack: Python, TypeScript, LLMs (provider-agnostic), browser automation
+
+</details>
+
+<details>
 <summary><b>✦ VOIDMEW Reel Bot: features & technical highlights</b></summary>
 
 <br />
@@ -97,7 +112,7 @@ I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India op
 
 </details>
 
-<sub>Both projects are private, so there are no public links.</sub>
+<sub>All three projects are private, so there are no public links.</sub>
 
 ## 🌱 Currently Exploring
 

@@ -212,6 +212,21 @@ PLANE = [
 ]
 
 
+def target(cx, cy, p=6):
+    """Pixel bullseye with an arrow in it."""
+    out = []
+    for gx in range(-8, 9):
+        for gy in range(-8, 9):
+            d = (gx * gx + gy * gy) ** .5
+            if d <= 8.4:
+                ring = int(d // 2.1)
+                out.append(r(cx + gx * p, cy + gy * p, p, p, (GLOW, PALE, "#7c3aed", PALE, INK)[min(ring, 4)]))
+    for i in range(1, 9):  # shaft from the top-right into the centre
+        out.append(r(cx + i * p, cy - i * p, p, p, "#facc15"))
+    out += [r(cx + 9 * p, cy - 11 * p, p, 3 * p, SOFT), r(cx + 8 * p, cy - 9 * p, 3 * p, p, SOFT)]  # fletching
+    return out
+
+
 def fix(rows):  # pad ragged rows so the sprite stays rectangular
     n = max(map(len, rows))
     return [row.ljust(n, ".") for row in rows]
@@ -231,10 +246,15 @@ def main():
                                                "m": "#c4b5fd"})
     reel_art += sprite(PLANE, 375, 70, 6, {"p": PALE})
     (OUT / "card-reels.svg").write_text(card(
-        2, "VOIDMEW Reel Bot", "PYTHON  ·  TELEGRAM BOT",
+        3, "VOIDMEW Reel Bot", "PYTHON  ·  TELEGRAM BOT",
         ["Cuts anime-style reels, writes the captions, then",
          "schedules and posts them to Instagram by itself."],
         ["PYTHON", "FFMPEG", "TELEGRAM", "AI"], reel_art, 23))
+    (OUT / "card-kairos.svg").write_text(card(
+        2, "Kairos AutoApply", "PYTHON  ·  AI DESKTOP APP",
+        ["Finds jobs, ranks them against a resume, tailors it,",
+         "fills the application and tracks every reply."],
+        ["PYTHON", "TYPESCRIPT", "LLM", "BROWSER AGENT"], target(300, 112), 31))
 
 
 if __name__ == "__main__":
