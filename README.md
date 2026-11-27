@@ -16,17 +16,17 @@
 
 ## ✦ About Me
 
-I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India operations from Hyderabad. I automate the busy work so the team can focus on people.
+I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India operations from Hyderabad. Officially, I run operations. Unofficially, I build robots so nobody has to fill out the same form twice.
 
-**Things I've built:**
+**Things I've built (so I could stop doing them myself):**
 
-- 🏢 An **HR platform** that runs everything from hiring to exit, now also live for another company
-- 🎯 **Kairos**, an AI engine that scores jobs, tailors resumes and applies automatically
-- 🤖 **Browser bots** for websites that have no API
-- 🧠 A personal **AI assistant** with voice and memory
-- 🎬 A bot that edits and posts **Instagram reels** by itself
+- 🏢 An **HR platform** that handles hiring to exit. It worked so well that another company runs it now too
+- 🎯 **Kairos**, an AI that job-hunts harder than most job hunters: it scores jobs, tailors resumes and applies
+- 🤖 **Browser bots** for websites that have never heard of an API
+- 🧠 A personal **AI assistant** with voice and memory. It remembers what I forget, which is most things
+- 🎬 A bot that edits and posts **Instagram reels** while I sleep
 
-**Off the clock:** ESP32 gadgets, local LLMs, and Android on a Nintendo Switch.
+**Off the clock:** ESP32 gadgets, local LLMs, and Android on a Nintendo Switch, because nobody said I couldn't.
 
 ## 🎯 What I Focus On
 
