@@ -16,11 +16,33 @@
 
 ## ✦ About Me
 
-I'm **Arshad Khan**, **Operations Lead at Tantech LLC**, based in Hyderabad, India.
+I'm **Arshad Khan**, **Operations Lead at Tantech LLC**, a US IT consulting company. I work from Hyderabad, India, and run operations for teams in both the US and India.
 
-My job is keeping the day-to-day running: hiring, onboarding, payroll and compliance for a US IT consulting company. When a task keeps repeating, I build software to do it: web apps, browser bots and AI assistants that take the manual work off the team.
+My work covers hiring, onboarding, payroll, work-authorization compliance, company IT and the web presence for Tantech and its sister companies. Much of it is engineering. I find the tasks that take up the team's day, replace them with software, and then keep that software running in production. I don't hand it off after the demo.
 
-Outside work, I tinker with ESP32 boards, local AI models and short-form video automation.
+**In practice, that has meant:**
+
+- 🏢 **Building the company's HR platform from scratch.** It covers the full employee lifecycle, from offer letter to exit packet, for US and India teams: e-signatures, government employment forms, document collection, reminders and nightly audits. It is now how the HR team works every day.
+- 🤖 **Putting browser bots on the repetitive work.** Playwright bots handle government and payroll portals that have no API. They use saved sessions, retries and human sign-off, so a person still approves anything that matters.
+- 📦 **Turning an internal tool into a product.** A white-label version of the platform now runs for another company on its own cloud server, with two-factor login, backups and uptime monitoring.
+- ☁️ **Moving it all to the cloud and keeping it up.** I migrated the platform from a single laptop to an Oracle Cloud VM behind Cloudflare, with health probes, alerting and automatic backups.
+- 🧭 **Taking over and rebuilding inherited systems.** When developers left, I took over their code, including an employee timesheet and compliance portal in TypeScript, and got it stable and shipping again.
+- 🧠 **Building a personal AI assistant.** It has voice and text modes, a 7 a.m. daily briefing, long-term memory and connectors to email and chat.
+- 🎬 **Automating a content channel.** A bot cuts, captions, schedules and posts Instagram reels without anyone touching it.
+- 🌐 **Designing and launching websites** for Tantech and its sister companies.
+
+**Off the clock:** I build ESP32 gadgets, run large language models locally, test trading strategies with paper-trading bots that send Telegram alerts, and put Android on a Nintendo Switch to see if it would work. It did.
+
+## 🎯 What I Focus On
+
+| Area | What it means in my work |
+| --- | --- |
+| ⚙️ **Operations Automation** | Turning manual HR, payroll and compliance steps into workflows that run by themselves, with an audit trail behind every action |
+| 🌐 **Browser Automation** | Reliable bots for websites that have no API: saved sessions, rate limits, crash recovery and a human approval step where it counts |
+| 📄 **Document Generation** | Filling, signing and stamping PDFs and Word files from templates: offer letters, government forms, contracts and letters |
+| 🧠 **AI Agents & LLMs** | Assistants built on Claude and on local models (Ollama) that read, draft, sort and route work, instead of only chatting |
+| ☁️ **Cloud & Reliability** | Linux servers, Cloudflare, PostgreSQL, backups, uptime alerts and deploys that are safe to run on a Friday |
+| 🧭 **Process Design** | Mapping how work really moves between people, then deciding what to automate and what should stay human |
 
 ## 🛠️ Tech Stack
 
@@ -43,10 +65,6 @@ Outside work, I tinker with ESP32 boards, local AI models and short-form video a
 </p>
 
 `Playwright` · `Ollama` · `FFmpeg` · `Oracle Cloud` · `Claude Code` · `ESP32`
-
-### What I Focus On
-
-`Operations Automation` · `Browser Automation` · `Document Generation (PDF / Word)` · `AI Agents & LLMs` · `Process Design`
 
 ## 📂 Featured Projects
 
