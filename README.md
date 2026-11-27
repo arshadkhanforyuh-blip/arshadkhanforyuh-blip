@@ -16,22 +16,17 @@
 
 ## ✦ About Me
 
-I'm **Arshad Khan**, **Operations Lead at Tantech LLC**, a US IT consulting company. I work from Hyderabad, India, and run operations for teams in both the US and India.
+I'm **Arshad Khan**, Operations Lead at **Tantech LLC**, running US and India operations from Hyderabad. I automate the busy work so the team can focus on people.
 
-My work covers hiring, onboarding, payroll, work-authorization compliance, company IT and the web presence for Tantech and its sister companies. Much of it is engineering. I find the tasks that take up the team's day, replace them with software, and then keep that software running in production. I don't hand it off after the demo.
+**Things I've built:**
 
-**In practice, that has meant:**
+- 🏢 An **HR platform** that runs everything from hiring to exit, now also live for another company
+- 🎯 **Kairos**, an AI engine that scores jobs, tailors resumes and applies automatically
+- 🤖 **Browser bots** for websites that have no API
+- 🧠 A personal **AI assistant** with voice and memory
+- 🎬 A bot that edits and posts **Instagram reels** by itself
 
-- 🏢 **Building the company's HR platform from scratch.** It covers the full employee lifecycle, from offer letter to exit packet, for US and India teams: e-signatures, government employment forms, document collection, reminders and nightly audits. It is now how the HR team works every day.
-- 🤖 **Putting browser bots on the repetitive work.** Playwright bots handle government and payroll portals that have no API. They use saved sessions, retries and human sign-off, so a person still approves anything that matters.
-- 📦 **Turning an internal tool into a product.** A white-label version of the platform now runs for another company on its own cloud server, with two-factor login, backups and uptime monitoring.
-- ☁️ **Moving it all to the cloud and keeping it up.** I migrated the platform from a single laptop to an Oracle Cloud VM behind Cloudflare, with health probes, alerting and automatic backups.
-- 🧭 **Taking over and rebuilding inherited systems.** When developers left, I took over their code, including an employee timesheet and compliance portal in TypeScript, and got it stable and shipping again.
-- 🧠 **Building a personal AI assistant.** It has voice and text modes, a 7 a.m. daily briefing, long-term memory and connectors to email and chat.
-- 🎬 **Automating a content channel.** A bot cuts, captions, schedules and posts Instagram reels without anyone touching it.
-- 🌐 **Designing and launching websites** for Tantech and its sister companies.
-
-**Off the clock:** I build ESP32 gadgets, run large language models locally, test trading strategies with paper-trading bots that send Telegram alerts, and put Android on a Nintendo Switch to see if it would work. It did.
+**Off the clock:** ESP32 gadgets, local LLMs, and Android on a Nintendo Switch.
 
 ## 🎯 What I Focus On
 
